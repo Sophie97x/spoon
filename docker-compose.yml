@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  brownie-site:
+    build: .
+    container_name: brownie-site
+    ports:
+      - "80:80"
+    restart: unless-stopped
+    environment:
+      - TZ=Europe/London

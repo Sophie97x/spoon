@@ -1,0 +1,384 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Travelling Spoon — Handmade Brownies</title>
+
+<meta name="description" content="Handmade brownies and bakes delivered to your door. Small-batch, ethically sourced, made in Gateshead.">
+
+<link rel="icon" href="https://www.thetravellingspoon.com/cdn/shop/files/tts-logo-top_32x32.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --accent:#d89b9b;
+  --choc:#6a3b2e;
+  --cream:#fffaf6;
+  --muted:#777;
+  --card:#ffffff;
+  --radius:14px;
+}
+
+* { box-sizing:border-box }
+
+body {
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background:var(--cream);
+  color:#222;
+}
+
+.wrap {
+  max-width:1200px;
+  margin:0 auto;
+  padding:0 20px;
+}
+
+/* HEADER */
+header {
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:#fff;
+  border-bottom:2px solid var(--accent);
+}
+
+.nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:16px 0;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  color:var(--choc);
+}
+
+.brand img {
+  height:48px;
+  border-radius:8px;
+}
+
+.brand h1 {
+  font-family:"Playfair Display", serif;
+  font-size:1.3rem;
+  margin:0;
+}
+
+nav a {
+  margin-left:16px;
+  text-decoration:none;
+  font-weight:600;
+  color:#333;
+  padding:10px 14px;
+  border-radius:10px;
+}
+
+nav a:hover {
+  background:var(--accent);
+  color:var(--choc);
+}
+
+.cta {
+  background:var(--choc);
+  color:#fff;
+}
+
+/* HERO */
+.hero {
+  min-height:55vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:
+    linear-gradient(rgba(0,0,0,.25),rgba(0,0,0,.2)),
+    url("https://www.thetravellingspoon.com/cdn/shop/files/front-page-red.jpg");
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+}
+
+.hero h2 {
+  font-family:"Playfair Display", serif;
+  font-size:3rem;
+  margin-bottom:12px;
+}
+
+.hero p {
+  font-size:1.1rem;
+  max-width:600px;
+  margin:0 auto 24px;
+}
+
+.hero a {
+  display:inline-block;
+  padding:14px 26px;
+  background:var(--accent);
+  color:var(--choc);
+  font-weight:700;
+  text-decoration:none;
+  border-radius:12px;
+}
+
+/* SECTIONS */
+main {
+  padding:60px 20px;
+}
+
+.section-title {
+  text-align:center;
+  font-family:"Playfair Display", serif;
+  font-size:2rem;
+  color:var(--choc);
+  margin-bottom:40px;
+}
+
+.grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:28px;
+}
+
+.card {
+  background:var(--card);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:0 10px 28px rgba(0,0,0,.08);
+  transition:.3s;
+}
+
+.card:hover {
+  transform:translateY(-6px);
+}
+
+.card img {
+  width:100%;
+  height:240px;
+  object-fit:cover;
+}
+
+.card-content {
+  padding:22px;
+}
+
+.card h3 {
+  font-family:"Playfair Display", serif;
+  color:var(--choc);
+  margin:0 0 10px;
+}
+
+.card p {
+  color:var(--muted);
+  line-height:1.6;
+}
+
+.card button {
+  margin-top:16px;
+  padding:12px 18px;
+  border:none;
+  border-radius:10px;
+  background:var(--accent);
+  color:var(--choc);
+  font-weight:700;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer {
+  background:var(--choc);
+  color:var(--cream);
+  margin-top:80px;
+  padding:50px 20px;
+  text-align:center;
+}
+
+footer a {
+  color:var(--accent);
+  text-decoration:none;
+  font-weight:600;
+}
+
+footer p {
+  margin:8px 0;
+  font-size:.95rem;
+}
+
+.footer-small {
+  font-size:.8rem;
+  opacity:.7;
+  margin-top:16px;
+}
+
+/* MOBILE */
+@media (max-width:768px) {
+  .hero h2 { font-size:2.1rem }
+  nav { display:none }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img src="https://www.thetravellingspoon.com/cdn/shop/files/tts-logo-top_32x32.png" alt="Logo">
+      <h1>The Travelling Spoon</h1>
+    </a>
+    <nav aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="outlet.html">Outlet</a>
+      <a href="events.html">Events</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Handmade Brownies & Bakes</h2>
+    <p>Gooey, fudgy, ethically sourced brownies — baked in small batches in Gateshead.</p>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <h2 class="section-title">New In Stock</h2>
+
+<div class="grid">
+
+  <div class="card">
+    <img src="data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>" alt="Birthday brownies" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>'">
+    <div class="card-content">
+      <h3>Construct Your Own Brownie Box</h3>
+      <p>Build your perfect brownie selection.</p>
+      <strong>£21.95</strong><br><br>
+      <button onclick="location.href='product-1.html'">
+        Show More
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>" alt="Outlet bakes" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>'">
+    <div class="card-content">
+      <h3>The Spoons’ Mega Mix</h3>
+      <p>A crowd-pleasing mix of favourites.</p>
+      <strong>£17.95</strong><br><br>
+      <button onclick="location.href='product-2.html'">
+        Show More
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>" alt="Event brownies" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>'">
+    <div class="card-content">
+      <h3>Box of Four Signature Brownies</h3>
+      <p>Our core flavours, perfectly balanced.</p>
+      <strong>£13.95</strong><br><br>
+      <button onclick="location.href='product-3.html'">
+        Show More
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://www.thetravellingspoon.com/cdn/shop/files/slab.jpg" alt="Birthday slab" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>'">
+    <div class="card-content">
+      <h3>Large Birthday Brownie Slab</h3>
+      <p>Perfect for sharing and celebrations.</p>
+      <strong>£32.95</strong><br><br>
+      <button onclick="location.href='product-4.html'">
+        Show More
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>" alt="Selection box" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>'">
+    <div class="card-content">
+      <h3>Six of the Bakers Selection</h3>
+      <p>A rotating baker’s choice box.</p>
+      <strong>£19.95</strong><br><br>
+      <button onclick="location.href='product-5.html'">
+        Show More
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>" alt="Humble Crumble" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>'">
+    <div class="card-content">
+      <h3>The Humble Crumble</h3>
+      <p>Soft, gooey, dangerously good.</p>
+      <strong>£21.95</strong><br><br>
+      <button onclick="location.href='product-6.html'">
+        Show More
+      </button>
+    </div>
+  </div>
+
+</div>
+
+<div style="text-align:center; margin: 40px 0;">
+  <a href="shop.html" style="display:inline-block; padding:14px 26px; background:var(--accent); color:var(--choc); font-weight:700; text-decoration:none; border-radius:12px; font-size:1rem;">View All Products</a>
+</div>
+
+  <h2 class="section-title">How We Work</h2>
+
+  <div class="grid">
+
+    <div class="card" id="order">
+      <img src="https://www.thetravellingspoon.com/cdn/shop/files/birthday-suit-2.jpg" alt="Birthday brownies" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>'">
+      <div class="card-content">
+        <h3>Order to Your Door</h3>
+        <p>Freshly baked brownies delivered UK-wide. Order before 1pm for next-day dispatch.</p>
+        <button onclick="location.href='shop.html'">Shop Online</button>
+      </div>
+    </div>
+
+    <div class="card" id="outlet">
+      <img src="https://www.thetravellingspoon.com/cdn/shop/files/website-135_1.jpg" alt="Outlet bakes" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>'">
+      <div class="card-content">
+        <h3>The Spoon’s Outlet</h3>
+        <p>Wonky edges, same great taste. Limited off-cuts available weekly at reduced prices.</p>
+        <button onclick="location.href='outlet.html'">View Outlet</button>
+      </div>
+    </div>
+
+    <div class="card" id="events">
+      <img src="https://www.thetravellingspoon.com/cdn/shop/files/keyboard-warriors-1-cover.jpg" alt="Event brownies" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 600 400%27><rect width=%27100%25%27 height=%27100%25%27 fill=%27%23f5e6d3%27/><text x=%27300%27 y=%27200%27 font-size=%2736%27 text-anchor=%27middle%27 dominant-baseline=%27middle%27 fill=%27%236a3b2e%27 font-family=%27Playfair%20Display%27>%F0%9F%8D%AB%20Brownie</text></svg>'">
+      <div class="card-content">
+        <h3>Weddings & Events</h3>
+        <p>Custom brownie boxes for weddings, parties and corporate events.</p>
+        <button onclick="location.href='events.html'">Get in Touch</button>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+
+<footer>
+  <p><strong>The Travelling Spoon</strong></p>
+  <p>Handmade in Gateshead · Small-batch bakes</p>
+  <p>
+    <a href="mailto:hello@thetravellingspoon.com">hello@thetravellingspoon.com</a> ·
+    <a href="tel:07749134041">07749 134041</a> ·
+    <a href="https://instagram.com/the_travellingspoon">@thetravellingspoon</a>
+  </p>
+  <p class="footer-small">
+    © 2026 The Travelling Spoon · Ethically sourced chocolate · Free range eggs
+  </p>
+</footer>
+
+</body>
+</html>

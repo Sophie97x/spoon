@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - The Travelling Spoon</title>
+  <style>
+    :root {
+      --accent: #d89b9b;
+      --choc: #6a3b2e;
+      --cream: #fffaf6;
+      --muted: #7a7a7a;
+    }
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+      color: var(--choc);
+      background: var(--cream);
+    }
+    
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1100;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(6px);
+      border-bottom: 2px solid var(--accent);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+    
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 0;
+    }
+    
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--choc);
+    }
+    
+    .brand img {
+      height: 48px;
+      border-radius: 8px;
+    }
+    
+    .brand h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      margin: 0;
+      font-weight: 600;
+    }
+    
+    nav {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+    }
+    
+    nav a {
+      color: #333;
+      text-decoration: none;
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: all 0.2s;
+    }
+    
+    nav a:hover {
+      background: var(--accent);
+      color: var(--choc);
+    }
+    
+    main {
+      max-width: 1200px;
+      margin: 3rem auto;
+      padding: 0 1.5rem;
+      min-height: calc(100vh - 300px);
+    }
+    
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      margin-bottom: 2rem;
+      color: var(--choc);
+      text-align: center;
+    }
+    
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    
+    .product-card {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+    
+    .product-image {
+      width: 100%;
+      height: 250px;
+      background: linear-gradient(135deg, #fffaf6 0%, #f0e6e0 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-size: 3.5rem;
+    }
+    
+    .product-info {
+      padding: 1.5rem;
+    }
+    
+    .product-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+      color: var(--choc);
+      min-height: 2.5rem;
+    }
+    
+    .product-price {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    
+    .btn {
+      width: 100%;
+      padding: 0.8rem;
+      background: var(--accent);
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+    
+    .btn:hover {
+      background: #c47a7a;
+    }
+    
+    footer {
+      background: white;
+      border-top: 1px solid #e6e6e6;
+      padding: 2rem;
+      text-align: center;
+      color: var(--muted);
+      margin-top: 3rem;
+    }
+    
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    
+    footer a:hover {
+      text-decoration: underline;
+    }
+    
+    @media (max-width: 768px) {
+      .header-content {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      
+      nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+      
+      h1 {
+        font-size: 1.8rem;
+      }
+      
+      .product-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="index.html">
+        <img src="https://www.thetravellingspoon.com/cdn/shop/files/tts-logo-top_32x32.png" alt="Logo">
+        <h1>The Travelling Spoon</h1>
+      </a>
+      <nav aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="outlet.html">Outlet</a>
+        <a href="events.html">Events</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>🛍️ Shop Now</h1>
+    <div class="product-grid">
+      <div class="product-card"><div class="product-image">🍫</div><div class="product-info"><h3 class="product-name">Construct Your Own Brownie Box</h3><p class="product-price">£21.95</p><button class="btn" onclick="location.href='product-1.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍰</div><div class="product-info"><h3 class="product-name">The Spoons' Mega Mix</h3><p class="product-price">£17.99</p><button class="btn" onclick="location.href='product-2.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍫</div><div class="product-info"><h3 class="product-name">Box of Four Signature Brownies</h3><p class="product-price">£13.99</p><button class="btn" onclick="location.href='product-3.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🎂</div><div class="product-info"><h3 class="product-name">Large Birthday Brownie Slab</h3><p class="product-price">£32.95</p><button class="btn" onclick="location.href='product-4.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍫</div><div class="product-info"><h3 class="product-name">Six Of the Bakers Selection</h3><p class="product-price">£19.95</p><button class="btn" onclick="location.href='product-5.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍰</div><div class="product-info"><h3 class="product-name">The Humble Crumble</h3><p class="product-price">£21.95</p><button class="btn" onclick="location.href='product-6.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍫</div><div class="product-info"><h3 class="product-name">Two For Eight Squid's</h3><p class="product-price">£8.00</p><button class="btn" onclick="location.href='product-7.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍰</div><div class="product-info"><h3 class="product-name">Old School Cake</h3><p class="product-price">£3.99</p><button class="btn" onclick="location.href='product-8.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍫</div><div class="product-info"><h3 class="product-name">Build Your Own Box</h3><p class="product-price">£21.95</p><button class="btn" onclick="location.href='product-9.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🥖</div><div class="product-info"><h3 class="product-name">Millionaires Short Bread Tray</h3><p class="product-price">£15.95</p><button class="btn" onclick="location.href='product-10.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍪</div><div class="product-info"><h3 class="product-name">Millionaires Shortbread Slice</h3><p class="product-price">£2.95</p><button class="btn" onclick="location.href='product-11.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🎁</div><div class="product-info"><h3 class="product-name">Instant Gift Voucher</h3><p class="product-price">from £10.00</p><button class="btn" onclick="location.href='product-12.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🎂</div><div class="product-info"><h3 class="product-name">Small Blondie Or Brownie Birthday Tray</h3><p class="product-price">£9.95</p><button class="btn" onclick="location.href='product-13.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">✨</div><div class="product-info"><h3 class="product-name">DESSERT TABLE</h3><p class="product-price">£250.00</p><button class="btn" onclick="location.href='product-14.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍮</div><div class="product-info"><h3 class="product-name">CRUMBLE PUDDINGS</h3><p class="product-price">£9.95</p><button class="btn" onclick="location.href='product-15.html'">Show More</button></div></div>
+      <div class="product-card"><div class="product-image">🍫</div><div class="product-info"><h3 class="product-name">Individual Brownies</h3><p class="product-price">£4.00</p><button class="btn" onclick="location.href='product-16.html'">Show More</button></div></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 The Travelling Spoon. All rights reserved.</p>
+    <p><a href="mailto:hello@thetravellingspoon.com">hello@thetravellingspoon.com</a> | <a href="tel:+447749134041">+44 7749 134041</a></p>
+  </footer>
+</body>
+</html>
