@@ -1,11 +1,8 @@
 # Use nginx as base image for serving static files
 FROM nginx:alpine
 
-# Copy all HTML files
-COPY *.html /usr/share/nginx/html/
-
-# Copy asset directory
-COPY The\ Travelling\ Spoon\ -\ The\ Travelling\ Spoon_files/ /usr/share/nginx/html/The\ Travelling\ Spoon\ -\ The\ Travelling\ Spoon_files/
+# Copy all files including HTML and assets
+COPY . /usr/share/nginx/html/
 
 # Expose port 80
 EXPOSE 80
