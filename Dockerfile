@@ -1,8 +1,8 @@
 # Use nginx as base image for serving static files
 FROM nginx:alpine
 
-# Copy all files including HTML and assets
-COPY . /usr/share/nginx/html/
+# Copy only the static site pages
+COPY *.html /usr/share/nginx/html/
 
 # Expose port 80
 EXPOSE 80
